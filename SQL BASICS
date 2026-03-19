@@ -1,0 +1,59 @@
+# DAY 1
+#FETCH ALL DATA
+SELECT *
+FROM student;
+
+#FETCH ONLY REQUIRED FIELD
+SELECT marks,name
+FROM student;
+
+#COUNT NO OF RECORDS
+SELECT COUNT(*)
+FROM student;
+
+#FILTER DATA
+SELECT *
+FROM student
+WHERE marks>75;
+
+#SORT DATA IN DESCENDING ORDER
+SELECT marks,name
+FROM student
+ORDER BY marks DESC;
+
+#DISTINCT (REMOVE DUPLICATES)
+SELECT DISTINCT city 
+FROM student;
+
+# DAY 2
+
+#WHERE + AND CONDITION
+SELECT * 
+FROM student
+WHERE marks > 70 AND major = 'CS';
+
+#ORDER BY (ASCENDING)
+SELECT * 
+FROM student
+ORDER BY name ASC;
+
+#LIMIT (TOP RECORDS)
+SELECT * 
+FROM student
+LIMIT 2;
+
+#COUNT WITH CONDITION
+SELECT COUNT(*) 
+FROM student
+WHERE major = 'CS';
+
+#UPDATE DATA
+UPDATE student
+SET major = 'IT'
+WHERE student_id = 1;
+
+#DELETE QUERY
+DELETE FROM student
+WHERE student_id = 2;
+
+
